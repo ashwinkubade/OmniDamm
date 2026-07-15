@@ -1,0 +1,40 @@
+# ============================================================
+# OmniDamm — Requirements
+# Install order matters — rdkit via conda, rest via pip
+# ============================================================
+
+# --- Core ---
+requests>=2.31.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# --- LangGraph + LLM ---
+langchain>=0.2.0
+langgraph>=0.2.0
+langchain-groq>=0.1.0
+
+# --- Graph ---
+networkx>=3.1
+pyvis>=0.3.2
+
+# --- ML / Chemistry ---
+# rdkit → install via conda: conda install -c conda-forge rdkit
+deepchem>=2.7.1
+transformers>=4.35.0
+torch>=2.0.0
+
+# --- RAG ---
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+
+# --- Visualization ---
+plotly>=5.15.0
+matplotlib>=3.7.0
+
+# --- UI ---
+streamlit>=1.28.0
+
+# --- Utilities ---
+tqdm>=4.65.0
+python-dotenv>=1.0.0
+biopython>=1.81       # NCBI Entrez utilities (optional)
